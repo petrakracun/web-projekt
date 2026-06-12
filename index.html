@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Search App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Recipe Search App</h1>
+        <p class="subtitle">Pretraži recepte pomoću TheMealDB API-ja</p>
+
+        <div class="search-box">
+            <input type="text" id="recipeInput" placeholder="Enter recipe name... npr. pasta, chicken, cake">
+            <button onclick="searchRecipe()">Search</button>
+        </div>
+
+        <div class="quick-search">
+            <button onclick="quickSearch('pasta')">Pasta</button>
+            <button onclick="quickSearch('chicken')">Chicken</button>
+            <button onclick="quickSearch('cake')">Cake</button>
+        </div>
+
+        <div id="recipeContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
